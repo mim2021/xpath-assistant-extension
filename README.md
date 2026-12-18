@@ -6,7 +6,7 @@ In Chrome DevTools, the extension appears as a panel named **QA Assistant**.
 
 ## Background
 
-A full UI redesign of a client's web portal invalidated the locators in about 2,000 automated test cases two days before a release. Finding and validating replacements by hand was not realistic in the time left. I built the first version of this extension in one day: click an element, check whether its locator is unique, and copy ready-to-use ZeuZ actions. Our five-person automation team used it to update most of the broken locators within two days and deliver the release on schedule. I have continued to improve it since.
+A full UI redesign of a client's web portal invalidated the locators in about 2,000 automated test cases two days before a release. Finding and validating replacements by hand was not realistic in the time left. I built the first version of this extension in one day: click an element, check whether its locator is unique, and copy ready-to-use ZeuZ actions. Our five-person automation team used it to update the broken locators in about 2,000 test cases within two days and deliver the release on schedule. I have continued to improve it since.
 
 ## Features
 
