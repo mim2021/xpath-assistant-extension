@@ -6,7 +6,7 @@ In Chrome DevTools, the extension appears as a panel named **QA Assistant**.
 
 ## Background
 
-A full UI redesign of a client's web portal broke the locators in about 2,000 automated test cases two days before a release. Finding and checking replacements by hand was not realistic in the time left, so I used Kiro to build the first version of this extension. It let us click an element, check whether its locator was unique and copy ready-to-use ZeuZ actions. Because ZeuZ test cases reuse steps, fixing one step repaired every test case that used it. Our five-person automation team restored about 2,000 test cases within two days, and the release shipped on schedule. I have continued to improve the extension since.
+A full UI redesign of a client's web portal broke the locators in about 2,000 automated test cases two days before a release. Finding and checking replacements by hand was not realistic in the time left, so I used Kiro to build the first version of this extension. It let us click an element, check whether its locator was unique and copy ready-to-use ZeuZ actions. Because one ZeuZ step can be linked to many test cases, fixing it once updated all of them. Our five-person automation team restored about 2,000 test cases within two days, and the release shipped on schedule. I have continued to improve the extension since.
 
 ## Features
 
